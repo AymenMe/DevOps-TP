@@ -1,0 +1,6 @@
+name: tpdc-ex1
+services:
+  web:
+    image: nginx:alpine
+    ports:
+      - "8201:80"
